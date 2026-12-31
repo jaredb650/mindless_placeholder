@@ -23,6 +23,23 @@
 export const events = [
     // ── UPCOMING ────────────────────────────────────────────────
     {
+        id: "kaonashi",
+        title: "KAONASHI",
+        subtitle: "Por primera vez en Puerto Rico — mathcore desde Philadelphia, cerrando su gira junto a Lilith's Demise. 1600 Av. Fernández Juncos · taquillas a través de Boletera",
+        series: null,
+        type: "alt",
+        date: "2027-02-20T20:00",
+        venue: "La Respuesta",
+        city: "Santurce, San Juan PR",
+        lineup: ["KAONASHI", "LILITH'S DEMISE", "WARLORDS", "MANRA"],
+        ticketUrl: "https://boletos.boletera.net/e/kaonashi-en-puerto-rico/tickets",
+        image: "/events/kaonashi.jpg",
+        imagePosition: "50% 28%",
+        status: "upcoming",
+    },
+
+    // ── PAST (the archive) ──────────────────────────────────────
+    {
         id: "resurrection",
         title: "RESURRECTION",
         subtitle: "Halloween night — en Halloween se levantan los zombies pa' moshear. Dress code: magos y zombies · $15",
@@ -32,13 +49,11 @@ export const events = [
         venue: "La Respuesta",
         city: "Santurce, San Juan PR",
         lineup: ["LEYSECA", "WARLORDS"],
-        ticketUrl: "https://boletera.net/event/resureccion-fc978dac-7201-4beb-85b9-8cc61f36576c",
+        ticketUrl: null,
         image: "/events/resurrection.jpg",
         imagePosition: "50% 10%",
-        status: "upcoming",
+        status: "past",
     },
-
-    // ── PAST (the archive) ──────────────────────────────────────
     {
         id: "puro-gruv",
         title: "PURO GRUV",
